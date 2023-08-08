@@ -5,6 +5,7 @@
 
 ## Code
 
+```java
     public List<XWPFRun> replace(XWPFParagraph paragraph, String marker, String newText) {
         XWPFRun run;
         String text;
@@ -76,7 +77,7 @@
         }
         return resultRuns;
     }
-
+```
 
 https://github.com/AxelRichter/poi-examples/blob/main/src/main/java/arichter/examples/apache/poi/wp/ReplaceTextInRuns.java
 
