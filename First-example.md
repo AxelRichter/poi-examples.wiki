@@ -79,6 +79,17 @@
     }
 ```
 
+<!-- language: java -->
+    private String s1EndsWithLeftPartOfS2(String s1, String s2) {
+        String overlap = "";
+        for (int i = 0; i < s2.length(); i++) {
+            if (s1.endsWith(s2.substring(0, i+1))) {
+                overlap = s2.substring(0, i+1);
+            }
+        }
+        return overlap;
+    }
+
 https://github.com/AxelRichter/poi-examples/blob/main/src/main/java/arichter/examples/apache/poi/wp/ReplaceTextInRuns.java
 
 
